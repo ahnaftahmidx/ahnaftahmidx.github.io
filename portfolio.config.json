@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "name": "MD Ahnaf Tahmid",
+    "barTitle": "MD AHNAF TAHMID",
+    "terminalUser": "ahnaf",
+    "domain": "ahnaftahmid",
+    "tagline": "creative developer, DreamVerse founder.",
+    "github": "ahnaftahmidx",
+    "storagePrefix": "ahnaftahmid-portfolio"
+  },
+  "about": {
+    "bio": "I'm MD Ahnaf Tahmid, a creative developer and the founder of DreamVerse.",
+    "extra": "Skills: HTML · CSS · JavaScript · React\nNo professional work experience yet"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:ahnaftahmidx69@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ahnaftahmidx"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1ExUbqcgXJ/"
+    }
+  ],
+  "work": [],
+  "projects": [],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}
